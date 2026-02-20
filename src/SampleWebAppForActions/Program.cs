@@ -15,11 +15,11 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-        app.UseRouting();
+app.UseRouting();
 
-    app.UseAuthorization();
+app.UseAuthorization();
 
-        app.MapStaticAssets();
+app.MapStaticAssets();
 app.MapRazorPages()
    .WithStaticAssets();
 
